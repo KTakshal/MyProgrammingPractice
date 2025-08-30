@@ -1,0 +1,30 @@
+package ARRAY;
+
+import java.util.Scanner;
+
+public class P37_User_multidimensioal {
+
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		
+		System.out.println("Enter the size of an outer array");
+		int outer = sc.nextInt();
+		System.out.println("enter the size of an inner array");
+		int inner = sc.nextInt();
+		int [] [] a= new int [outer][inner];
+		
+		for (int i = 0; i < a.length; i++) {
+			for (int j = 0; j < a[i].length; j++) {
+				System.out.println("Enter the element");
+				a[i][j]=sc.nextInt();
+			}
+		}
+		for (int i = 0; i < a.length; i++) {
+			for (int j = 0; j < a[i].length; j++) {
+				System.out.println(a[i][j]);
+			}
+		}
+
+	}
+
+}
